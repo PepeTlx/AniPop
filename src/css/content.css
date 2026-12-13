@@ -23,3 +23,9 @@ button[data-anipop-button]:is(:hover, :focus-visible)::after {
   white-space: nowrap;
   pointer-events: none;
 }
+
+/* Mantener visible la fila durante el acceso por teclado. */
+[data-testid="bottom-controls-autohide"]:has([data-anipop-button]:focus-visible) {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}

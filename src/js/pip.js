@@ -21,6 +21,7 @@
     layout.textContent = `
       html, body { margin:0; width:100%; height:100%; overflow:hidden; background:black }
       #player-container { position:relative!important; width:100%!important; height:100%!important; max-height:none!important }
+      #player-container .katamariDesktop { zoom:var(--anipop-scale, 1) }
       [data-anipop-button] { display:none!important }
     `;
     doc.head.append(layout);
@@ -33,10 +34,16 @@
     const next = container.nextSibling;
     const marker = document.createElement('div');
     let pip;
+    function fitControls() {
+      // La fila de escritorio ocupa unos 550 px y el panel exige 281 px de alto.
+      const scale = Math.min(1, pip.innerWidth / 580, pip.innerHeight / 300);
+      pip.document.documentElement.style.setProperty('--anipop-scale', String(scale));
+    }
     function finish() {
       if (session?.finish !== finish) return;
       session = null;
       pip?.removeEventListener('pagehide', finish);
+      pip?.removeEventListener('resize', fitControls);
       if (marker.parentNode) marker.replaceWith(container);
       else if (pip && container.ownerDocument === pip.document && parent.isConnected) {
         parent.insertBefore(container, next?.parentNode === parent ? next : null);
@@ -51,6 +58,8 @@
       if (!parent.isConnected || container.parentNode !== parent) return finish();
       pip.addEventListener('pagehide', finish, { once: true });
       copyStyles(pip.document);
+      fitControls();
+      pip.addEventListener('resize', fitControls);
       marker.style.height = container.offsetHeight + 'px';
       parent.insertBefore(marker, container);
       pip.document.body.append(container);

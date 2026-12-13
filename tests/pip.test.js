@@ -21,8 +21,9 @@ function setup() {
   };
   const container = { parentNode: parent, ownerDocument: document, isConnected: true };
   const pip = Object.assign(new EventTarget(), {
+    innerWidth: 640, innerHeight: 360,
     document: {
-      documentElement: {}, createElement: document.createElement, head: { append() {} },
+      documentElement: { style: { setProperty(key, value) { this[key] = value; } } }, createElement: document.createElement, head: { append() {} },
       body: { append(node) { node.parentNode = this; node.ownerDocument = pip.document; } }
     },
     close() { this.closed = true; this.dispatchEvent(new Event('pagehide')); }
@@ -63,5 +64,34 @@ test('un fallo al trasladar permite reintentar', async () => {
   await AniPop.open({ container }, () => {});
   assert.equal(container.parentNode, parent);
   assert.equal(pip.closed, true);
+  assert.equal(AniPop.isFloating(), false);
+});
+
+test('ajusta solo la interfaz al reducir la ventana y libera el listener al cerrar', async () => {
+  const { AniPop, pip, container } = setup();
+  const scale = () => Number(pip.document.documentElement.style['--anipop-scale']);
+  await AniPop.open({ container }, () => {});
+  assert.equal(scale(), 1);
+  pip.innerHeight = 150;
+  pip.dispatchEvent(new Event('resize'));
+  assert.equal(scale(), 0.5);
+  pip.innerHeight = 360;
+  pip.innerWidth = 435;
+  pip.dispatchEvent(new Event('resize'));
+  assert.equal(scale(), 0.75);
+  pip.innerWidth = 900;
+  pip.dispatchEvent(new Event('resize'));
+  assert.equal(scale(), 1);
+  AniPop.close();
+  pip.innerWidth = 300;
+  pip.dispatchEvent(new Event('resize'));
+  assert.equal(scale(), 1);
+});
+
+test('una apertura rechazada deja el reproductor en la página', async () => {
+  const { AniPop, api, container, parent } = setup();
+  api.requestWindow = async () => { throw new Error('apertura rechazada'); };
+  await AniPop.open({ container }, () => {});
+  assert.equal(container.parentNode, parent);
   assert.equal(AniPop.isFloating(), false);
 });

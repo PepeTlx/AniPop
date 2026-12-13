@@ -49,3 +49,9 @@ La prueba con Document Picture-in-Picture conserva el mismo video y copia las ho
 ## Controles y pistas
 
 Se probaron pausa, reanudación, saltos, volumen, idioma, subtítulos y calidad. Las pistas disponibles dependen del episodio. El indicador de audio puede diferir del idioma reproducido. Cambiar el ajuste de calidad no garantiza una resolución inmediata.
+
+## Pruebas de integración
+
+Se verificaron el cambio de episodio en la ventana, el cierre al salir de la reproducción y la recuperación tras una apertura rechazada. La interfaz se ajustó para que los controles quepan en ventanas pequeñas. Se probó la apertura con Enter, pero queda pendiente validar el recorrido completo con Tab.
+
+Para ejecutar las pruebas locales usa `node --test tests/detection.test.js tests/pip.test.js`.

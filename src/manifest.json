@@ -1,5 +1,19 @@
 {
   "manifest_version": 3,
   "name": "AniPop",
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "description": "Detecta el reproductor original de Crunchyroll al abrir un episodio.",
+  "minimum_chrome_version": "116",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.crunchyroll.com/*"
+      ],
+      "js": [
+        "js/player.js",
+        "js/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
 }

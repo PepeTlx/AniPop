@@ -4,4 +4,5 @@
 
 ## 0.1.0 — En desarrollo
 
-- Manifiesto mínimo de AniPop en `src/`, sin permisos ni scripts registrados.
+- Manifest V3 con scripts limitados a HTTPS en www.crunchyroll.com, sin permisos de API adicionales.
+- Detección del reproductor y limpieza del estado al salir del episodio.

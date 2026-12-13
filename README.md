@@ -2,7 +2,7 @@
 
 AniPop será una extensión de Chrome para ver episodios de Crunchyroll en una ventana flotante mientras usas otras aplicaciones. El objetivo es conservar el reproductor original con sus controles, subtítulos, idiomas y calidad.
 
-**Estado actual** — La base 0.1.0 se puede cargar en Chrome desde `src/`. Aún no ejecuta scripts ni solicita permisos. Primero comprobaremos si Document Picture-in-Picture permite trasladar y restaurar el reproductor sin interrumpir la reproducción.
+**Estado actual** — AniPop 0.1.0 detecta el reproductor en Chrome 116 o superior. El botón y la ventana flotante siguen pendientes para el bloque 06.
 
 ## Documentación
 
@@ -13,7 +13,7 @@ AniPop será una extensión de Chrome para ver episodios de Crunchyroll en una v
 
 ## Estructura del proyecto
 
-En `chrome://extensions`, activa el modo de desarrollador, elige «Cargar extensión sin empaquetar» y selecciona `src/`. No se requiere compilación.
+En `chrome://extensions`, activa el modo de desarrollador, elige «Cargar extensión sin empaquetar» y selecciona `src/`. Recarga las pestañas de Crunchyroll que ya estaban abiertas. No se requiere compilación.
 
 | Ruta | Uso previsto |
 |---|---|

@@ -45,3 +45,7 @@ El contenedor tiene posición relativa. Bitmovin y el video usan posición absol
 ## Traslado y restauración
 
 La prueba con Document Picture-in-Picture conserva el mismo video y copia las hojas de estilo. Un marcador reserva su posición para restaurarlo al cerrar la ventana.
+
+## Controles y pistas
+
+Se probaron pausa, reanudación, saltos, volumen, idioma, subtítulos y calidad. Las pistas disponibles dependen del episodio. El indicador de audio puede diferir del idioma reproducido. Cambiar el ajuste de calidad no garantiza una resolución inmediata.

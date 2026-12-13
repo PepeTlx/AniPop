@@ -4,6 +4,8 @@
 
 Sigue viendo tus episodios de Crunchyroll mientras trabajas, programas o navegas. AniPop abre el reproductor original en una ventana que permanece visible sobre otras aplicaciones.
 
+**[Descargar AniPop 0.1.0 (ZIP)](https://github.com/PepeTlx/AniPop/releases/download/v0.1.0/AniPop-0.1.0.zip)** · [Ver la última versión en GitHub](https://github.com/PepeTlx/AniPop/releases/latest)
+
 ## Cómo usar AniPop
 
 1. Reproduce un episodio en [Crunchyroll](https://www.crunchyroll.com/) y mueve el puntero sobre el video para mostrar los controles.

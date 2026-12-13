@@ -1,6 +1,6 @@
 # AniPop
 
-> Estado: planificación inicial. Versión del documento: 2.
+> Estado: planificación inicial. Versión del documento: 3.
 > Nombre del proyecto: AniPop.
 
 ## 1. Descripción
@@ -45,7 +45,7 @@ La compatibilidad con el reproductor actual todavía no está comprobada. Debe v
 
 ## 6. Documentación y seguimiento
 
-`INDEX.md` concentra las decisiones y requisitos; `ROADMAP.md` define el orden de implementación y sus dependencias. Se podrán separar más documentos cuando el proyecto crezca.
+Consulta [el plan de desarrollo](ROADMAP.md) y el [historial de cambios](CHANGELOG.md).
 
 **Avance:** 0 de 8 bloques completados. No se ha escrito código ni realizado pruebas.
 

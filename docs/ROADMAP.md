@@ -14,6 +14,7 @@
 - [x] Definir el nombre: AniPop.
 - [x] Crear `INDEX.md`.
 - [x] Crear `ROADMAP.md`.
+- [x] Crear el repositorio y organizar la documentación de seguimiento (plan 00).
 - [ ] Preparar el entorno de desarrollo y las herramientas de Chrome.
 
 ## Fase 1: validación técnica

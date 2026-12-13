@@ -1,6 +1,6 @@
 # AniPop
 
-> Estado: preparación de entrega. Versión del documento: 11.
+> Estado: versión 0.1.0 completada para instalación local. Versión del documento: 12.
 > Nombre del proyecto: AniPop.
 
 ## 1. Descripción
@@ -37,7 +37,7 @@ AniPop es una extensión de Google Chrome diseñada exclusivamente para Crunchyr
 | 05 | Crear la extensión de Chrome | Completado |
 | 06 | Integrar el botón en el reproductor | Completado |
 | 07 | Probar y corregir errores | Completado |
-| 08 | Empaquetar la extensión | Pendiente |
+| 08 | Empaquetar la extensión | Completado |
 
 ## 5. Límites y validaciones
 
@@ -47,6 +47,6 @@ Se validaron la apertura y la restauración desde la extensión y los controles 
 
 Consulta [el plan de desarrollo](ROADMAP.md) y el [historial de cambios](CHANGELOG.md).
 
-**Avance:** 7 de 8 bloques completados. Ver [resultados de las pruebas](PLAYER.md).
+**Avance:** 8 de 8 bloques completados. Ver [resultados de las pruebas](PLAYER.md).
 
-**Siguiente paso:** bloque 08, empaquetar la extensión y documentar su instalación.
+**Entrega local** — `dist/AniPop-0.1.0.zip`. Consulta la [guía de instalación y actualización](../README.md).

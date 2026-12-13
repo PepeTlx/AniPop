@@ -4,6 +4,12 @@
   "version": "0.1.0",
   "description": "Abre el reproductor original de Crunchyroll en una ventana flotante.",
   "minimum_chrome_version": "116",
+  "icons": {
+    "16": "assets/icons/icon-16.png",
+    "32": "assets/icons/icon-32.png",
+    "48": "assets/icons/icon-48.png",
+    "128": "assets/icons/icon-128.png"
+  },
   "content_scripts": [
     {
       "matches": [

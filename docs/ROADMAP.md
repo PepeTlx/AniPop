@@ -6,7 +6,7 @@
 
 **Meta:** convertir el reproductor original de Crunchyroll en una ventana flotante de Chrome, conservando sus funciones sin crear otro reproductor.
 
-**Estado actual:** preparación de entrega. Siguiente paso: 08.
+**Estado actual:** versión 0.1.0 completada para instalación local.
 
 ## Fase 0: preparación
 
@@ -41,7 +41,7 @@
 | Paso | Actividad | Depende de | Estado |
 |---|---|---|---|
 | 07 | Probar cambios de episodio, navegación, redimensionamiento, cierre y errores | 06 | Completado |
-| 08 | Empaquetar la extensión y documentar su instalación local | 07 | Pendiente |
+| 08 | Empaquetar la extensión y documentar su instalación local | 07 | Completado |
 
 ## Criterios de finalización
 
@@ -55,4 +55,4 @@
 
 Evaluar publicación en Chrome Web Store y mejoras opcionales. No forman parte del alcance inicial.
 
-**Avance de implementación:** 7 de 8 pasos (87,5 %). Ver [pruebas y limitaciones](PLAYER.md).
+**Avance de implementación:** 8 de 8 pasos (100 %). Ver [pruebas y limitaciones](PLAYER.md).

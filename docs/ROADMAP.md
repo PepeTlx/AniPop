@@ -6,7 +6,7 @@
 
 **Meta:** convertir el reproductor original de Crunchyroll en una ventana flotante de Chrome, conservando sus funciones sin crear otro reproductor.
 
-**Estado actual:** planificación inicial. Siguiente paso: 01.
+**Estado actual:** validación técnica. Siguiente paso: 02.
 
 ## Fase 0: preparación
 
@@ -16,13 +16,13 @@
 - [x] Crear `ROADMAP.md`.
 - [x] Crear el repositorio y organizar la documentación de seguimiento (plan 00).
 - [x] Crear la estructura inicial en `src/` y el manifiesto mínimo (plan 00.1).
-- [ ] Preparar el entorno de desarrollo y las herramientas de Chrome.
+- [x] Preparar el entorno de desarrollo y las herramientas de Chrome.
 
 ## Fase 1: validación técnica
 
 | Paso | Actividad | Depende de | Estado |
 |---|---|---|---|
-| 01 | Inspeccionar el reproductor: DOM, contenedor, video, subtítulos e iframes | Fase 0 | Pendiente |
+| 01 | Inspeccionar el reproductor: DOM, contenedor, video, subtítulos e iframes | Fase 0 | [Inspeccionado](PLAYER.md) |
 | 02 | Probar Document Picture-in-Picture mediante una acción del usuario | 01 | Pendiente |
 | 03 | Trasladar y restaurar el reproductor original con sus estilos | 02 | Pendiente |
 | 04 | Validar reproducción, subtítulos, controles, idiomas y calidad | 03 | Pendiente |
@@ -55,4 +55,4 @@
 
 Evaluar publicación en Chrome Web Store y mejoras opcionales. No forman parte del alcance inicial.
 
-**Avance de implementación:** 0 de 8 pasos (0 %). No se han realizado pruebas técnicas todavía.
+**Avance de implementación:** 1 de 8 pasos (12,5 %). Falta comprobar el renderizado de subtítulos con texto visible.

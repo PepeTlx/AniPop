@@ -1,6 +1,6 @@
 # AniPop
 
-> Estado: planificación inicial. Versión del documento: 4.
+> Estado: validación técnica. Versión del documento: 5.
 > Nombre del proyecto: AniPop.
 
 ## 1. Descripción
@@ -30,7 +30,7 @@ AniPop es una extensión de Google Chrome diseñada exclusivamente para Crunchyr
 
 | Bloque | Tarea | Estado |
 |---|---|---|
-| 01 | Inspeccionar el reproductor original y su DOM | Pendiente |
+| 01 | Inspeccionar el reproductor original y su DOM | [Inspeccionado](PLAYER.md) |
 | 02 | Probar Document Picture-in-Picture | Pendiente |
 | 03 | Trasladar y restaurar el reproductor | Pendiente |
 | 04 | Verificar subtítulos, controles y continuidad de reproducción | Pendiente |
@@ -41,12 +41,12 @@ AniPop es una extensión de Google Chrome diseñada exclusivamente para Crunchyr
 
 ## 5. Límites y validaciones
 
-La compatibilidad con el reproductor actual todavía no está comprobada. Debe verificarse si utiliza iframes, si sus estilos y eventos funcionan en otra ventana y si la reproducción protegida continúa al trasladarlo. También se debe comprobar el cambio de episodio y la restauración al cerrar la ventana.
+La compatibilidad con el reproductor actual todavía no está comprobada. En la vista inspeccionada el reproductor está en el documento principal. Debe verificarse si sus estilos y eventos funcionan en otra ventana y si la reproducción protegida continúa al trasladarlo. También se debe comprobar el cambio de episodio y la restauración al cerrar la ventana.
 
 ## 6. Documentación y seguimiento
 
 Consulta [el plan de desarrollo](ROADMAP.md) y el [historial de cambios](CHANGELOG.md).
 
-**Avance:** 0 de 8 bloques completados. La [estructura inicial](../README.md) usa `src/` como raíz de la extensión. Aún no se ha probado el reproductor.
+**Avance:** 1 de 8 bloques completado. La [inspección](PLAYER.md) identificó `#player-container` como candidato. Falta confirmar la capa de subtítulos.
 
-**Siguiente paso:** bloque 01, inspección del reproductor de Crunchyroll mediante las herramientas de desarrollador de Chrome.
+**Siguiente paso:** bloque 02, probar Document Picture-in-Picture mediante una acción del usuario.

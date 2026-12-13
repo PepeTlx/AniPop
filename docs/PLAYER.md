@@ -1,0 +1,43 @@
+# Reproductor de Crunchyroll
+
+## Contenedor del reproductor
+
+Se encontró un único `#player-container` en el documento principal. Contiene el video y la interfaz personalizada en ramas distintas. Los tres iframes de la página estaban fuera del reproductor. Para esta vista basta consultar el documento principal.
+
+Árbol simplificado con niveles intermedios omitidos.
+
+```text
+.video-player-wrapper
+├── .video-player-spacer
+└── #player-container
+    ├── .bitmovinplayer-container
+    │   ├── video
+    │   ├── .bitmovinplayer-poster
+    │   └── capa de texto candidata
+    ├── .katamariDesktop
+    │   └── [data-testid="player-controls-root"]
+    └── .player-accessibility-announcer
+```
+
+Mover solo la rama de Bitmovin dejaría atrás los controles. El espaciador pertenece al diseño de la página y podría ayudar a conservar el espacio original.
+
+## Comprobación de lectura
+
+En la consola del documento principal, comprobar que haya un candidato y que contenga ambas ramas antes de usarlo.
+
+```js
+const players = document.querySelectorAll('#player-container');
+const player = players[0];
+({
+  unico: players.length === 1,
+  video: !!player?.querySelector('.bitmovinplayer-container video'),
+  controles: !!player?.querySelector('[data-testid="player-controls-root"]'),
+  iframes: player?.querySelectorAll('iframe').length
+});
+```
+
+Se observaron controles propios con `video.controls` desactivado. Dentro del contenedor, los valores de `data-testid` incluyen `play-pause-button`, `track-selection-button`, `player-settings-menu-button` y `fullscreen-button`. La fila de controles de la derecha permite situar el botón junto al de pantalla completa.
+
+## Estilos y compatibilidad
+
+El contenedor tiene posición relativa. Bitmovin y el video usan posición absoluta. El video usa `object-fit: contain`. Los selectores pueden cambiar al actualizarse la interfaz de Crunchyroll.

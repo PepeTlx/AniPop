@@ -7,6 +7,7 @@ AniPop será una extensión de Chrome para ver episodios de Crunchyroll en una v
 ## Documentación
 
 - [Especificación y decisiones](docs/INDEX.md)
+- [Inspección del reproductor](docs/PLAYER.md)
 - [Plan de desarrollo](docs/ROADMAP.md)
 - [Cambios del producto](docs/CHANGELOG.md)
 

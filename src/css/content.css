@@ -1,0 +1,25 @@
+button[data-anipop-button] {
+  position: relative;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+button[data-anipop-button] svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+button[data-anipop-button]:is(:hover, :focus-visible)::after {
+  content: attr(aria-label);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  right: 0;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: #141519;
+  color: white;
+  font: 600 14px/1.4 system-ui, sans-serif;
+  white-space: nowrap;
+  pointer-events: none;
+}

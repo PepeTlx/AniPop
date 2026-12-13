@@ -6,7 +6,7 @@
 
 **Meta:** convertir el reproductor original de Crunchyroll en una ventana flotante de Chrome, conservando sus funciones sin crear otro reproductor.
 
-**Estado actual:** desarrollo. Siguiente paso: 06.
+**Estado actual:** pruebas. Siguiente paso: 07.
 
 ## Fase 0: preparación
 
@@ -34,7 +34,7 @@
 | Paso | Actividad | Depende de | Estado |
 |---|---|---|---|
 | 05 | Crear la extensión Manifest V3, limitar permisos a Crunchyroll y detectar el reproductor | 04 | Completado |
-| 06 | Integrar el botón flotante y gestionar apertura, cierre y restauración | 05 | Pendiente |
+| 06 | Integrar el botón flotante y gestionar apertura, cierre y restauración | 05 | Completado |
 
 ## Fase 3: pruebas y entrega
 
@@ -55,4 +55,4 @@
 
 Evaluar publicación en Chrome Web Store y mejoras opcionales. No forman parte del alcance inicial.
 
-**Avance de implementación:** 5 de 8 pasos (62,5 %). Repetir las comprobaciones de audio, pistas y resolución en el bloque 07.
+**Avance de implementación:** 6 de 8 pasos (75 %). Repetir las comprobaciones de audio, pistas y resolución en el bloque 07.

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "AniPop",
   "version": "0.1.0",
-  "description": "Detecta el reproductor original de Crunchyroll al abrir un episodio.",
+  "description": "Abre el reproductor original de Crunchyroll en una ventana flotante.",
   "minimum_chrome_version": "116",
   "content_scripts": [
     {
@@ -11,7 +11,12 @@
       ],
       "js": [
         "js/player.js",
+        "js/pip.js",
+        "js/button.js",
         "js/content.js"
+      ],
+      "css": [
+        "css/content.css"
       ],
       "run_at": "document_idle"
     }

@@ -6,3 +6,6 @@
 
 - Manifest V3 con scripts limitados a HTTPS en www.crunchyroll.com, sin permisos de API adicionales.
 - Detección del reproductor y limpieza del estado al salir del episodio.
+- Botón SVG «Abrir ventana flotante» junto a pantalla completa.
+- Traslado del reproductor con sus estilos y restauración al cerrar Document PiP.
+- Protección frente a aperturas simultáneas y cancelaciones durante la apertura.

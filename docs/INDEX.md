@@ -1,6 +1,6 @@
 # AniPop
 
-> Estado: versión 0.1.0 completada para instalación local. Versión del documento: 13.
+> Estado: versión 0.1.0 completada para instalación local. Versión del documento: 14.
 > Nombre del proyecto: AniPop.
 > Licencia: [MIT](../license.md).
 
@@ -50,4 +50,4 @@ Consulta [el plan de desarrollo](ROADMAP.md) y el [historial de cambios](CHANGEL
 
 **Avance:** 8 de 8 bloques completados. Ver [resultados de las pruebas](PLAYER.md).
 
-**Entrega local** — `dist/AniPop-0.1.0.zip`. Consulta la [guía de instalación y actualización](../README.md).
+**[Release v0.1.0](https://github.com/PepeTlx/AniPop/releases/tag/v0.1.0)** — `dist/AniPop-0.1.0.zip`. Consulta la [guía de instalación y actualización](../README.md).

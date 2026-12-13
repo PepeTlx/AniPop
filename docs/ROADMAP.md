@@ -15,6 +15,7 @@
 - [x] Crear `INDEX.md`.
 - [x] Crear `ROADMAP.md`.
 - [x] Crear el repositorio y organizar la documentación de seguimiento (plan 00).
+- [x] Crear la estructura inicial en `src/` y el manifiesto mínimo (plan 00.1).
 - [ ] Preparar el entorno de desarrollo y las herramientas de Chrome.
 
 ## Fase 1: validación técnica

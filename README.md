@@ -44,3 +44,9 @@ Cierra la ventana flotante y reemplaza los archivos de la carpeta instalada por 
 ## Desinstalación
 
 Cierra la ventana flotante, abre `chrome://extensions` y pulsa **Quitar** en la tarjeta de AniPop. Confirma la eliminación y recarga las pestañas de Crunchyroll.
+
+## Licencia
+
+AniPop se distribuye bajo la [licencia MIT](license.md).
+
+Copyright © 2026 PepeTlx y CarrrilloTlx.

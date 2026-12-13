@@ -1,7 +1,8 @@
 # AniPop
 
-> Estado: versión 0.1.0 completada para instalación local. Versión del documento: 12.
+> Estado: versión 0.1.0 completada para instalación local. Versión del documento: 13.
 > Nombre del proyecto: AniPop.
+> Licencia: [MIT](../license.md).
 
 ## 1. Descripción
 

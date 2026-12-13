@@ -1,6 +1,6 @@
 # AniPop
 
-> Estado: validación técnica. Versión del documento: 6.
+> Estado: validación técnica. Versión del documento: 7.
 > Nombre del proyecto: AniPop.
 
 ## 1. Descripción
@@ -32,7 +32,7 @@ AniPop es una extensión de Google Chrome diseñada exclusivamente para Crunchyr
 |---|---|---|
 | 01 | Inspeccionar el reproductor original y su DOM | [Inspeccionado](PLAYER.md) |
 | 02 | Probar Document Picture-in-Picture | [Probado](PLAYER.md) |
-| 03 | Trasladar y restaurar el reproductor | Pendiente |
+| 03 | Trasladar y restaurar el reproductor | [Probado](PLAYER.md) |
 | 04 | Verificar subtítulos, controles y continuidad de reproducción | Pendiente |
 | 05 | Crear la extensión de Chrome | Pendiente |
 | 06 | Integrar el botón en el reproductor | Pendiente |
@@ -41,12 +41,12 @@ AniPop es una extensión de Google Chrome diseñada exclusivamente para Crunchyr
 
 ## 5. Límites y validaciones
 
-La compatibilidad con el reproductor actual todavía no está comprobada. En la vista inspeccionada el reproductor está en el documento principal. Debe verificarse si sus estilos y eventos funcionan en otra ventana y si la reproducción protegida continúa al trasladarlo. También se debe comprobar el cambio de episodio y la restauración al cerrar la ventana.
+Se comprobó el traslado y la restauración del reproductor en un episodio de Chrome de escritorio. Falta validar los controles, los subtítulos, los idiomas, la calidad y el cambio de episodio.
 
 ## 6. Documentación y seguimiento
 
 Consulta [el plan de desarrollo](ROADMAP.md) y el [historial de cambios](CHANGELOG.md).
 
-**Avance:** 2 de 8 bloques completados. La [inspección](PLAYER.md) identificó `#player-container` como candidato. Falta confirmar la capa de subtítulos.
+**Avance:** 3 de 8 bloques completados. Ver [resultados de las pruebas](PLAYER.md).
 
-**Siguiente paso:** bloque 03, probar el traslado y la restauración del reproductor.
+**Siguiente paso:** bloque 04, validar reproducción, controles, subtítulos, idiomas y calidad.

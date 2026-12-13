@@ -41,3 +41,7 @@ Se observaron controles propios con `video.controls` desactivado. Dentro del con
 ## Estilos y compatibilidad
 
 El contenedor tiene posición relativa. Bitmovin y el video usan posición absoluta. El video usa `object-fit: contain`. Los selectores pueden cambiar al actualizarse la interfaz de Crunchyroll.
+
+## Traslado y restauración
+
+La prueba con Document Picture-in-Picture conserva el mismo video y copia las hojas de estilo. Un marcador reserva su posición para restaurarlo al cerrar la ventana.
